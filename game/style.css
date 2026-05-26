@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Press Start 2P', 'Courier New', monospace;
+  user-select: none;
+}
+
+#game-wrapper {
+  border: 3px solid #8B0000;
+  box-shadow: 0 0 30px #8B0000, 0 0 80px #400000;
+}
+
+canvas { display: block; }
+
+#controls-info {
+  display: flex;
+  justify-content: space-between;
+  width: 800px;
+  margin-top: 14px;
+  font-size: 8px;
+  line-height: 2;
+}
+
+.p1-controls { color: #FFD700; }
+.p2-controls { color: #4488FF; text-align: right; }
